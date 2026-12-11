@@ -1,0 +1,13 @@
+[project]
+name = "qtlab2627-qubit1"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "circle-fit>=0.2.1",
+    "ipykernel>=7.3.0",
+    "matplotlib>=3.10.9",
+    "numpy<2",
+    "pandas>=2.3.3",
+    "scipy>=1.15.3",
+    "tqdm>=4.70.1",
+]
