@@ -1,7 +1,13 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
 [project]
 name = "qtlab2627-qubit1"
 version = "0.1.0"
-requires-python = ">=3.10"
+description = ""
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
 dependencies = [
     "circle-fit>=0.2.1",
     "ipykernel>=7.3.0",
@@ -11,3 +17,6 @@ dependencies = [
     "scipy>=1.15.3",
     "tqdm>=4.70.1",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/qtlab"]
